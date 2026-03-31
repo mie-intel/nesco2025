@@ -61,7 +61,6 @@ developers can rely on accurate and contextually relevant suggestions. Best rega
    example: `feature/hero.harun`
 
    ### Branch Types
-
    - `feature`: A new feature
    - `fix`: A bug fix
    - `docs`: Documentation only changes
@@ -126,7 +125,6 @@ developers can rely on accurate and contextually relevant suggestions. Best rega
    example: `feat(hero): add hero section`
 
    ### Commit Types
-
    - `ci`: Changes to our CI configuration files and scripts
    - `chore`: Changes to the build process or auxiliary tools and libraries such as documentation
      generation
