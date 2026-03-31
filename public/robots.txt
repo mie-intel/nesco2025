@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Host
-Host: https://nesco.id
+Host: https://mieintel-nesco25.vercel.app
 
 # Sitemaps
-Sitemap: https://nesco.id/sitemap.xml
+Sitemap: https://mieintel-nesco25.vercel.app/sitemap.xml

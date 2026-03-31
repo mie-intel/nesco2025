@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { IoIosArrowDown } from 'react-icons/io';
 import { motion, AnimatePresence } from 'framer-motion';
 import { LogoNesco } from '@/components/Element/index';
-import { createClient } from '@/utils/supabase/client';
+// import { createClient } from '@/utils/supabase/client';
 import Image from 'next/image';
 
 const routes = [
@@ -283,18 +283,18 @@ export const Navbar = () => {
   const toggleChildDropdown = (index) => setopenChild(openChild === index ? null : index);
   const toggleLoginDropdown = () => setLoginOpenDropdown(!loginOpenDropdown);
 
-  const supabase = createClient();
+  // const supabase = createClient();
 
-  useEffect(() => {
-    async function fetchUser() {
-      const {
-        data: { user },
-      } = await supabase.auth.getUser();
-      setUser(user);
-    }
+  // useEffect(() => {
+  //   async function fetchUser() {
+  //     const {
+  //       data: { user },
+  //     } = await supabase.auth.getUser();
+  //     setUser(user);
+  //   }
 
-    fetchUser();
-  }, [supabase.auth]);
+  //   fetchUser();
+  // }, [supabase.auth]);
 
   return (
     <nav className="fixed left-0 top-0 z-[100] w-full bg-lightyellow font-kodeMono drop-shadow-offset">
