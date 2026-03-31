@@ -11,7 +11,7 @@ export async function middleware(request: NextRequest) {
     return NextResponse.json({ message: 'Access denied' }, { status: 403 });
   }
 
-  return await updateSession(request);
+  return NextResponse.next();
 }
 
 export const config = {
